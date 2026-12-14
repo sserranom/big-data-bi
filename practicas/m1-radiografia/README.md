@@ -1,6 +1,6 @@
 # Radiografía: previsión de la demanda y distribución de stock en Zara (Inditex)
 
-**Grupo:** 
+**Grupo:** Luis Vasquez, Sergio Serrano, Èric Cedran
 
 ---
 
